@@ -1,0 +1,492 @@
+[
+  {
+    "id": "b84ee12a-09ef-421b-82de-0441a926375b",
+    "title": "Abbey Road",
+    "artist": "The Beatles",
+    "releaseYear": 1969,
+    "genres": ["rock", "pop"],
+    "durationSeconds": 2820,
+    "trackCount": 17,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/e1f8c3c8c8e14c9c9d9e0a2f3b4c5d6e.png"
+  },
+  {
+    "id": "2e0b6c8a-3f4d-5e6f-7a8b-9c0d1e2f3a4b",
+    "title": "Thriller",
+    "artist": "Michael Jackson",
+    "releaseYear": 1982,
+    "genres": ["pop", "rnb", "disco"],
+    "durationSeconds": 2538,
+    "trackCount": 9,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/3b54885952161aaea4ce2965b2db1638.png"
+  },
+  {
+    "id": "3a1b2c3d-4e5f-6a7b-8c9d-0e1f2a3b4c5d",
+    "title": "Back in Black",
+    "artist": "AC/DC",
+    "releaseYear": 1980,
+    "genres": ["hard rock", "rock"],
+    "durationSeconds": 2525,
+    "trackCount": 10,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/9f2c3e1d4a5b6c7d8e9f0a1b2c3d4e5f.png"
+  },
+  {
+    "id": "4b2c3d4e-5f6a-7b8c-9d0e-1f2a3b4c5d6e",
+    "title": "The Dark Side of the Moon",
+    "artist": "Pink Floyd",
+    "releaseYear": 1973,
+    "genres": ["progressive rock", "art rock"],
+    "durationSeconds": 2580,
+    "trackCount": 10,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6.png"
+  },
+  {
+    "id": "5c3d4e5f-6a7b-8c9d-0e1f-2a3b4c5d6e7f",
+    "title": "Rumours",
+    "artist": "Fleetwood Mac",
+    "releaseYear": 1977,
+    "genres": ["rock", "soft rock"],
+    "durationSeconds": 2400,
+    "trackCount": 11,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7.png"
+  },
+  {
+    "id": "6d4e5f6a-7b8c-9d0e-1f2a-3b4c5d6e7f8a",
+    "title": "Nevermind",
+    "artist": "Nirvana",
+    "releaseYear": 1991,
+    "genres": ["grunge", "alternative rock"],
+    "durationSeconds": 2892,
+    "trackCount": 12,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8.png"
+  },
+  {
+    "id": "7e5f6a7b-8c9d-0e1f-2a3b-4c5d6e7f8a9b",
+    "title": "The Joshua Tree",
+    "artist": "U2",
+    "releaseYear": 1987,
+    "genres": ["rock", "alternative rock"],
+    "durationSeconds": 3060,
+    "trackCount": 11,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9.png"
+  },
+  {
+    "id": "8f6a7b8c-9d0e-1f2a-3b4c-5d6e7f8a9b0c",
+    "title": "Led Zeppelin IV",
+    "artist": "Led Zeppelin",
+    "releaseYear": 1971,
+    "genres": ["hard rock", "blues rock"],
+    "durationSeconds": 2620,
+    "trackCount": 8,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0.png"
+  },
+  {
+    "id": "9a7b8c9d-0e1f-2a3b-4c5d-6e7f8a9b0c1d",
+    "title": "1989",
+    "artist": "Taylor Swift",
+    "releaseYear": 2014,
+    "genres": ["pop", "synth-pop"],
+    "durationSeconds": 2900,
+    "trackCount": 13,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1.png"
+  },
+  {
+    "id": "0b8c9d0e-1f2a-3b4c-5d6e-7f8a9b0c1d2e",
+    "title": "21",
+    "artist": "Adele",
+    "releaseYear": 2011,
+    "genres": ["pop", "soul"],
+    "durationSeconds": 2880,
+    "trackCount": 11,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2.png"
+  },
+  {
+    "id": "1c9d0e1f-2a3b-4c5d-6e7f-8a9b0c1d2e3f",
+    "title": "Born to Run",
+    "artist": "Bruce Springsteen",
+    "releaseYear": 1975,
+    "genres": ["rock", "heartland rock"],
+    "durationSeconds": 2394,
+    "trackCount": 8,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3.png"
+  },
+  {
+    "id": "2d0e1f2a-3b4c-5d6e-7f8a-9b0c1d2e3f4a",
+    "title": "Purple Rain",
+    "artist": "Prince",
+    "releaseYear": 1984,
+    "genres": ["pop", "rock", "rnb"],
+    "durationSeconds": 2640,
+    "trackCount": 9,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4.png"
+  },
+  {
+    "id": "3e1f2a3b-4c5d-6e7f-8a9b-0c1d2e3f4a5b",
+    "title": "OK Computer",
+    "artist": "Radiohead",
+    "releaseYear": 1997,
+    "genres": ["alternative rock", "art rock"],
+    "durationSeconds": 3234,
+    "trackCount": 12,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5.png"
+  },
+  {
+    "id": "4f2a3b4c-5d6e-7f8a-9b0c-1d2e3f4a5b6c",
+    "title": "Hotel California",
+    "artist": "Eagles",
+    "releaseYear": 1976,
+    "genres": ["rock", "soft rock"],
+    "durationSeconds": 2672,
+    "trackCount": 9,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6.png"
+  },
+  {
+    "id": "5a3b4c5d-6e7f-8a9b-0c1d-2e3f4a5b6c7d",
+    "title": "The Wall",
+    "artist": "Pink Floyd",
+    "releaseYear": 1979,
+    "genres": ["progressive rock", "art rock"],
+    "durationSeconds": 4860,
+    "trackCount": 26,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7.png"
+  },
+  {
+    "id": "6b4c5d6e-7f8a-9b0c-1d2e-3f4a5b6c7d8e",
+    "title": "appetite for destruction",
+    "artist": "Guns N' Roses",
+    "releaseYear": 1987,
+    "genres": ["hard rock", "glam metal"],
+    "durationSeconds": 3326,
+    "trackCount": 12,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8.png"
+  },
+  {
+    "id": "7c5d6e7f-8a9b-0c1d-2e3f-4a5b6c7d8e9f",
+    "title": "A Night at the Opera",
+    "artist": "Queen",
+    "releaseYear": 1975,
+    "genres": ["rock", "progressive rock"],
+    "durationSeconds": 2592,
+    "trackCount": 12,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9.png"
+  },
+  {
+    "id": "8d6e7f8a-9b0c-1d2e-3f4a-5b6c7d8e9f0a",
+    "title": "Goodbye Yellow Brick Road",
+    "artist": "Elton John",
+    "releaseYear": 1973,
+    "genres": ["rock", "pop"],
+    "durationSeconds": 4680,
+    "trackCount": 17,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0.png"
+  },
+  {
+    "id": "9e7f8a9b-0c1d-2e3f-4a5b-6c7d8e9f0a1b",
+    "title": "Lemonade",
+    "artist": "Beyonce",
+    "releaseYear": 2016,
+    "genres": ["rnb", "pop"],
+    "durationSeconds": 2952,
+    "trackCount": 12,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1.png"
+  },
+  {
+    "id": "af8a9b0c-1d2e-3f4a-5b6c-7d8e9f0a1b2c",
+    "title": "good kid, m.A.A.d city",
+    "artist": "Kendrick Lamar",
+    "releaseYear": 2012,
+    "genres": ["hip-hop", "conscious hip-hop"],
+    "durationSeconds": 4092,
+    "trackCount": 12,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2.png"
+  },
+  {
+    "id": "b09b0c1d-2e3f-4a5b-6c7d-8e9f0a1b2c3d",
+    "title": "Random Access Memories",
+    "artist": "Daft Punk",
+    "releaseYear": 2013,
+    "genres": ["electronic", "disco"],
+    "durationSeconds": 4464,
+    "trackCount": 13,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3.png"
+  },
+  {
+    "id": "c10c1d2e-3f4a-5b6c-7d8e-9f0a1b2c3d4e",
+    "title": "In Rainbows",
+    "artist": "Radiohead",
+    "releaseYear": 2007,
+    "genres": ["alternative rock", "art rock"],
+    "durationSeconds": 2552,
+    "trackCount": 10,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4.png"
+  },
+  {
+    "id": "d21d2e3f-4a5b-6c7d-8e9f-0a1b2c3d4e5f",
+    "title": "Is This It",
+    "artist": "The Strokes",
+    "releaseYear": 2001,
+    "genres": ["indie rock", "garage rock revival"],
+    "durationSeconds": 2178,
+    "trackCount": 11,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5.png"
+  },
+  {
+    "id": "e32e3f4a-5b6c-7d8e-9f0a-1b2c3d4e5f6a",
+    "title": "My Beautiful Dark Twisted Fantasy",
+    "artist": "Kanye West",
+    "releaseYear": 2010,
+    "genres": ["hip-hop", "progressive rap"],
+    "durationSeconds": 4140,
+    "trackCount": 13,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6.png"
+  },
+  {
+    "id": "f43f4a5b-6c7d-8e9f-0a1b-2c3d4e5f6a7b",
+    "title": "The Miseducation of Lauryn Hill",
+    "artist": "Lauryn Hill",
+    "releaseYear": 1998,
+    "genres": ["rnb", "hip-hop", "neo soul"],
+    "durationSeconds": 4680,
+    "trackCount": 16,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7.png"
+  },
+  {
+    "id": "054a5b6c-7d8e-9f0a-1b2c-3d4e5f6a7b8c",
+    "title": "Blue",
+    "artist": "Joni Mitchell",
+    "releaseYear": 1971,
+    "genres": ["folk", "singer-songwriter"],
+    "durationSeconds": 2163,
+    "trackCount": 10,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8.png"
+  },
+  {
+    "id": "165b6c7d-8e9f-0a1b-2c3d-4e5f6a7b8c9d",
+    "title": "Pet Sounds",
+    "artist": "The Beach Boys",
+    "releaseYear": 1966,
+    "genres": ["pop", "baroque pop"],
+    "durationSeconds": 2170,
+    "trackCount": 13,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9.png"
+  },
+  {
+    "id": "276c7d8e-9f0a-1b2c-3d4e-5f6a7b8c9d0e",
+    "title": "What's Going On",
+    "artist": "Marvin Gaye",
+    "releaseYear": 1971,
+    "genres": ["soul", "rnb"],
+    "durationSeconds": 2124,
+    "trackCount": 9,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0.png"
+  },
+  {
+    "id": "387d8e9f-0a1b-2c3d-4e5f-6a7b8c9d0e1f",
+    "title": "Songs in the Key of Life",
+    "artist": "Stevie Wonder",
+    "releaseYear": 1976,
+    "genres": ["soul", "rnb", "funk"],
+    "durationSeconds": 6300,
+    "trackCount": 21,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1.png"
+  },
+  {
+    "id": "498e9f0a-1b2c-3d4e-5f6a-7b8c9d0e1f2a",
+    "title": "Kid A",
+    "artist": "Radiohead",
+    "releaseYear": 2000,
+    "genres": ["electronic", "experimental rock"],
+    "durationSeconds": 2968,
+    "trackCount": 10,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2.png"
+  },
+  {
+    "id": "509f0a1b-2c3d-4e5f-6a7b-8c9d0e1f2a3b",
+    "title": "Blonde",
+    "artist": "Frank Ocean",
+    "releaseYear": 2016,
+    "genres": ["rnb", "art pop"],
+    "durationSeconds": 3600,
+    "trackCount": 17,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2a3.png"
+  },
+  {
+    "id": "610a1b2c-3d4e-5f6a-7b8c-9d0e1f2a3b4c",
+    "title": "Channel Orange",
+    "artist": "Frank Ocean",
+    "releaseYear": 2012,
+    "genres": ["rnb", "neo soul"],
+    "durationSeconds": 3726,
+    "trackCount": 17,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/e9f0a1b2c3d4e5f6a7b8c9d0e1f2a3b4.png"
+  },
+  {
+    "id": "721b2c3d-4e5f-6a7b-8c9d-0e1f2a3b4c5d",
+    "title": "Funeral",
+    "artist": "Arcade Fire",
+    "releaseYear": 2004,
+    "genres": ["indie rock", "art rock"],
+    "durationSeconds": 2870,
+    "trackCount": 10,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/f0a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5.png"
+  },
+  {
+    "id": "832c3d4e-5f6a-7b8c-9d0e-1f2a3b4c5d6e",
+    "title": "Loveless",
+    "artist": "My Bloody Valentine",
+    "releaseYear": 1991,
+    "genres": ["shoegaze", "noise pop"],
+    "durationSeconds": 2926,
+    "trackCount": 11,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6.png"
+  },
+  {
+    "id": "943d4e5f-6a7b-8c9d-0e1f-2a3b4c5d6e7f",
+    "title": "Currents",
+    "artist": "Tame Impala",
+    "releaseYear": 2015,
+    "genres": ["psychedelic rock", "synth-pop"],
+    "durationSeconds": 3120,
+    "trackCount": 13,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7.png"
+  },
+  {
+    "id": "a54e5f6a-7b8c-9d0e-1f2a-3b4c5d6e7f8a",
+    "title": "AM",
+    "artist": "Arctic Monkeys",
+    "releaseYear": 2013,
+    "genres": ["rock", "indie rock"],
+    "durationSeconds": 2508,
+    "trackCount": 12,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8.png"
+  },
+  {
+    "id": "b65f6a7b-8c9d-0e1f-2a3b-4c5d6e7f8a9b",
+    "title": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+    "artist": "David Bowie",
+    "releaseYear": 1972,
+    "genres": ["glam rock", "rock"],
+    "durationSeconds": 2319,
+    "trackCount": 11,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9.png"
+  },
+  {
+    "id": "c76a7b8c-9d0e-1f2a-3b4c-5d6e7f8a9b0c",
+    "title": "Heroes",
+    "artist": "David Bowie",
+    "releaseYear": 1977,
+    "genres": ["art rock", "electronic"],
+    "durationSeconds": 2460,
+    "trackCount": 10,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0.png"
+  },
+  {
+    "id": "d87b8c9d-0e1f-2a3b-4c5d-6e7f8a9b0c1d",
+    "title": "The Velvet Underground & Nico",
+    "artist": "The Velvet Underground",
+    "releaseYear": 1967,
+    "genres": ["rock", "art rock", "experimental"],
+    "durationSeconds": 2913,
+    "trackCount": 11,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1.png"
+  },
+  {
+    "id": "e98c9d0e-1f2a-3b4c-5d6e-7f8a9b0c1d2e",
+    "title": "Remain in Light",
+    "artist": "Talking Heads",
+    "releaseYear": 1980,
+    "genres": ["new wave", "post-punk"],
+    "durationSeconds": 2406,
+    "trackCount": 8,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2.png"
+  },
+  {
+    "id": "fa9d0e1f-2a3b-4c5d-6e7f-8a9b0c1d2e3f",
+    "title": "The Queen Is Dead",
+    "artist": "The Smiths",
+    "releaseYear": 1986,
+    "genres": ["indie rock", "jangle pop"],
+    "durationSeconds": 2249,
+    "trackCount": 10,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3.png"
+  },
+  {
+    "id": "0b0e1f2a-3b4c-5d6e-7f8a-9b0c1d2e3f4a",
+    "title": "Doolittle",
+    "artist": "Pixies",
+    "releaseYear": 1989,
+    "genres": ["alternative rock", "indie rock"],
+    "durationSeconds": 2335,
+    "trackCount": 15,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4.png"
+  },
+  {
+    "id": "1c1f2a3b-4c5d-6e7f-8a9b-0c1d2e3f4a5b",
+    "title": "Homogenic",
+    "artist": "Bjork",
+    "releaseYear": 1997,
+    "genres": ["electronic", "art pop"],
+    "durationSeconds": 2734,
+    "trackCount": 10,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5.png"
+  },
+  {
+    "id": "2d2a3b4c-5d6e-7f8a-9b0c-1d2e3f4a5b6c",
+    "title": "Achtung Baby",
+    "artist": "U2",
+    "releaseYear": 1991,
+    "genres": ["alternative rock", "electronic rock"],
+    "durationSeconds": 3336,
+    "trackCount": 12,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6.png"
+  },
+  {
+    "id": "3e3b4c5d-6e7f-8a9b-0c1d-2e3f4a5b6c7d",
+    "title": "Automatic for the People",
+    "artist": "R.E.M.",
+    "releaseYear": 1992,
+    "genres": ["alternative rock", "folk rock"],
+    "durationSeconds": 2920,
+    "trackCount": 12,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7.png"
+  },
+  {
+    "id": "4f4c5d6e-7f8a-9b0c-1d2e-3f4a5b6c7d8e",
+    "title": "Graceland",
+    "artist": "Paul Simon",
+    "releaseYear": 1986,
+    "genres": ["pop", "world"],
+    "durationSeconds": 2552,
+    "trackCount": 11,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8.png"
+  },
+  {
+    "id": "5a5d6e7f-8a9b-0c1d-2e3f-4a5b6c7d8e9f",
+    "title": "Licensed to Ill",
+    "artist": "Beastie Boys",
+    "releaseYear": 1986,
+    "genres": ["hip-hop", "rap rock"],
+    "durationSeconds": 2640,
+    "trackCount": 13,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9.png"
+  },
+  {
+    "id": "6b6e7f8a-9b0c-1d2e-3f4a-5b6c7d8e9f0a",
+    "title": "Enter the Wu-Tang (36 Chambers)",
+    "artist": "Wu-Tang Clan",
+    "releaseYear": 1993,
+    "genres": ["hip-hop", "east coast hip-hop"],
+    "durationSeconds": 3720,
+    "trackCount": 12,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0.png"
+  },
+  {
+    "id": "7c7f8a9b-0c1d-2e3f-4a5b-6c7d8e9f0a1b",
+    "title": "Illmatic",
+    "artist": "Nas",
+    "releaseYear": 1994,
+    "genres": ["hip-hop", "east coast hip-hop"],
+    "durationSeconds": 2374,
+    "trackCount": 10,
+    "coverUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1.png"
+  }
+]
